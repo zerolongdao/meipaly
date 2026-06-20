@@ -1,0 +1,146 @@
+/* HEADER*/
+/*DÙNG RIÊNG*/
+/*b1 xóa dấu tròn đen
+b2 xóa dấu gạch chân
+b3 đổi màu chữ
+b4 sắp xếp theo chiều ngang 1 hàng 
+b5 thêm khoảng cách giữa các mục menu
+b6 thêm hiệu ứng rê chuột vào menu */
+.logo p{display: inline;}
+.logo{font-size: 32px;}
+*{margin: 0;
+  padding: 0;}
+header{padding: 20px 0;
+    position: absolute;
+   width: 100%;}
+header ul{list-style: none;}
+header a{text-decoration: none; color: white;
+transition: all 0.5s;}
+header ul li{display: inline; margin: 0px 5px;}
+nav{width: 70%;
+    margin: auto;
+display: flex;
+justify-content: space-between;
+align-items: center;}
+header li a:hover {color: #e62b4a
+;}
+header li.active a{color: #e62b4a
+;}
+html,body{
+   font-family: "Oswald", sans-serif;
+} 
+
+/**Carousel*/
+.carousel{background-image: url('../img/home_slider.jpg');
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+  height: 700px;
+display: flex;
+justify-content: center;
+align-items: center;}
+.carousel_content{color: white;
+text-align: center;}
+.carousel_content p{font-size: 25px;}
+.carousel_content h1{font-size: 75px;}
+.carousel_content a{color: white;font-size: 50px;}
+.carousel_content button
+{color: white;
+padding: 15px 30px;
+background-color: #e62b4a;
+border: 1px solid #e62b4a;
+font-size: 20px;
+font-family: "Oswald", sans-serif;
+}
+.carousel_content button:hover
+{background-color: #af2239;
+transition: 1s;}
+/*Showcasse*/
+.showcase{
+  padding: 100px 0;
+}
+.showcase_container{
+  width: 70%;
+  margin: auto;}
+  .showcase_content{
+    display: grid;
+    /*100%/3->33.33%,tạo 3 cột kích thước bằng nhau*/
+    grid-template-columns: repeat(3,33.33%);
+    gap: 30px;
+  }
+  .showcase_items{
+    height: 400px;
+    position: relative;
+  }
+  .showcase_overplay{
+    position: absolute;
+    top:0;
+    left:0;
+
+    width: 100%;
+    height: 100%;
+    background-color: rgba(230, 43, 74, 0.499);
+    opacity: 0;
+    transition: all 0.5;
+    overflow: hidden;
+  }
+  .showcase_items:hover .showcase_overplay{
+    opacity: 1;
+  }
+  .showcase_icon{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    transform: translateY(100%);
+    transition: all 0.5S;
+  }
+  .showcase_items:hover .showcase_icon{
+    transform: translateY(0);
+  }
+  .showcase_text{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    transform: translateY(50px);
+    transition: 0.5s;
+  }
+  .showcase_items:hover .showcase_text{
+    transform: translateY(0);
+  }
+  .showcase_icon a{
+    display: block;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    background-color: white;
+  }
+  .showcase_items img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(50%);
+  }
+/*Number*/
+.number{
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.number_content{
+  width: 70%;
+  margin: auto;
+  display: flex;
+}
+.number_item{
+  width: 25%;
+}
+/*dùng selector thứ tự thẻ*/
+.number_item p:first-child{
+  font-size: 60px;
+  color: white;
+}
+.number_item p:last-child{
+  font-size: 20px;
+  color: #888888;
+}
